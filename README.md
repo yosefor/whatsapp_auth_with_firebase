@@ -211,7 +211,7 @@ Modify the `UserData` interface and the user creation process in the `verifyCode
 
 ## License
 
-[MIT License](LICENSE)
+[MITNC-1.0](LICENSE) — MIT + No Claude License
 
 ## Contributing
 
